@@ -19,3 +19,18 @@ spec:
         image: nginx:1.30.3-alpine
         ports:
         - containerPort: 8080
+        volumeMounts:
+          - name: media-data
+            mountPath: /var/www/media/
+          - name: nginx-config
+            mountPath: /etc/nginx/conf.d/default.conf
+            subPath: nginx.conf
+            readOnly: true
+        
+      volumes:
+        - name: nginx-config
+          configMap :
+            name: nginx-config-file
+        - name: media-data
+          persistentVolumeClaim:
+            claimName: nginx-persistent-volume-claim
