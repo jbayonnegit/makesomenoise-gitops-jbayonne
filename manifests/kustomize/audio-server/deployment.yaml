@@ -33,4 +33,4 @@ spec:
             name: nginx-config-file
         - name: media-data
           persistentVolumeClaim:
-            claimName: nginx-persistent-volume-claim
+            claimName: media-persistent-volume-claim
