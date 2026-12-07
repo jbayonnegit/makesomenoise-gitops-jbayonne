@@ -18,7 +18,7 @@ spec:
       - name: nginx-media
         image: nginx:1.30.3-alpine
         ports:
-        - containerPort: 8080
+        - containerPort: 80
         volumeMounts:
           - name: media-data
             mountPath: /var/www/media/

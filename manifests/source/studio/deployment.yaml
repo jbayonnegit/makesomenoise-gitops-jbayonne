@@ -18,4 +18,4 @@ spec:
       - name: studio
         image: jbayonne/42-makesomenoise:studio-latest
         ports:
-        - containerPort: 8080
+        - containerPort: 80
