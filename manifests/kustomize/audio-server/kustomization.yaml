@@ -3,6 +3,8 @@ kind: Kustomization
 
 resources:
   - deployment.yaml
+  - service.yaml
+  - nginx-volume-claim.yaml
 
 configMapGenerator:
 - name: nginx-config-file
