@@ -39,3 +39,33 @@ spec:
                 name: studio
                 port:
                   number: 80
+    - host: makesomenoise.com
+      http:
+        paths:
+          - path: /samples/
+            pathType: Prefix
+            backend:
+              service:
+                name: nginx-media
+                port:
+                  number: 80
+    - host: makesomenoise.com
+      http:
+        paths:
+          - path: /tracks/
+            pathType: Prefix
+            backend:
+              service:
+                name: nginx-media
+                port:
+                  number: 80
+    - host: makesomenoise.com
+      http:
+        paths:
+          - path: /avatars/
+            pathType: Prefix
+            backend:
+              service:
+                name: nginx-media
+                port:
+                  number: 80
