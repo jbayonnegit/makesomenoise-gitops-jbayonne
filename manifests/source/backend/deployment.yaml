@@ -14,6 +14,8 @@ spec:
       labels:
         app: backend
     spec:
+      nodeSelector:
+        kubernetes.io/hostname: k3d-dev-agent-0
       containers:
       - name: backend
         image: jbayonne/42-makesomenoise:back-latest
